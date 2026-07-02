@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TestarsPay | Login</title>
+
+    <link rel="stylesheet"
+          href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        💳 TestarsPay
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Register</a>
+
+        <a href="login.html">Login</a>
+
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <div class="left">
+
+        <h1>Welcome Back 👋</h1>
+
+        <p>
+
+            Login to access your TestarsPay wallet.
+
+        </p>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+
+                <label for="loginEmail">
+
+                    Email Address
+
+                </label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label for="loginPassword">
+
+                    Password
+
+                </label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required>
+
+            </div>
+
+
+            <div class="terms">
+
+                <input
+                    type="checkbox"
+                    id="rememberMe">
+
+                <label for="rememberMe">
+
+                    Remember Me
+
+                </label>
+
+            </div>
+
+
+            <button
+                type="submit">
+
+                Login
+
+            </button>
+
+        </form>
+
+        <p
+            class="login-link">
+
+            Forgot Password?
+
+        </p>
+
+        <p
+            class="login-link">
+
+            Don't have an account?
+
+            <a href="index.html">
+
+                Create Account
+
+            </a>
+
+        </p>
+
+    </div>
+
+
+    <div
+        class="right">
+
+        <h2>
+
+            Welcome Back
+
+        </h2>
+
+        <div class="feature">
+
+            💳 View Account Balance
+
+        </div>
+
+        <div class="feature">
+
+            💸 Transfer Money
+
+        </div>
+
+        <div class="feature">
+
+            📊 Transaction History
+
+        </div>
+
+        <div class="feature">
+
+            🔐 Secure Login
+
+        </div>
+
+        <div class="feature">
+
+            🌍 Access Anywhere
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+const loginForm = document.getElementById("loginForm");
+
+loginForm.addEventListener("submit",(e)=>{
+
+    e.preventDefault();
+
+    alert("Login Successful!");
+
+});
+
+</script>
+
+</body>
+
+</html>

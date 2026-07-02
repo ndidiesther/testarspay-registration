@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Successful | TestarsPay</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="success-card">
+
+    <h1>🎉 Account Created Successfully!</h1>
+
+    <p id="welcomeMessage">
+        Welcome!
+    </p>
+
+    <p>
+        Your TestarsPay account has been created successfully.
+    </p>
+
+    <a href="login.html">
+        Continue to Login
+    </a>
+
+</div>
+
+<script>
+
+const customerName = localStorage.getItem("customerName");
+
+if(customerName){
+
+    document.getElementById("welcomeMessage").innerHTML =
+        `<strong>Welcome, ${customerName} 👋</strong>`;
+
+}else{
+
+    document.getElementById("welcomeMessage").innerHTML =
+        "<strong>Welcome 👋</strong>";
+
+}
+
+</script>
+
+</body>
+</html>
